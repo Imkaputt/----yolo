@@ -1,0 +1,9 @@
+ultralytics
+deepface
+opencv-python
+tf-keras
+pandas
+numpy
+
+
+
